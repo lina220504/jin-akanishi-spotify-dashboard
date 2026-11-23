@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-11-23T05:59:15.613Z",
+  "lastUpdated": "2026-11-23T06:27:05.168Z",
   "artist": {
     "id": "5gSFxPK5Te7WRIKL5CEWos",
     "name": "Jin Akanishi",
-    "followers": 100016,
+    "followers": 100039,
     "popularity": 41,
     "genres": [
       "j-pop"
@@ -4021,7 +4021,7 @@
       "images": [
         {
           "height": null,
-          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72c8c88ee44e74838f20bc4b90e",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c8c88ee44e74838f20bc4b90e",
           "width": null
         }
       ],
@@ -4101,36 +4101,11 @@
       "images": [
         {
           "height": null,
-          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c2180a695c59a6effa37a19ce",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da842180a695c59a6effa37a19ce",
           "width": null
         }
       ],
       "owner": "Asuka"
-    },
-    {
-      "id": "1jHN5Cz9eB8udTYGjuUW1F",
-      "name": "KAT-TUN 6人曲(赤西参加曲)リリース順",
-      "description": "KAT-TUNの6人曲リリース順です🏴‍☠️シングル化されているものはアルバムから抜いて重複ないようにしています🎶",
-      "followers": 0,
-      "tracks_total": 62,
-      "images": [
-        {
-          "height": 640,
-          "url": "https://mosaic.scdn.co/640/ab67616d00001e020a4cb089d28b0895a6735db3ab67616d00001e024ac3fbaa3144607316cc269dab67616d00001e027b583a4730c050819179882cab67616d00001e027e36452d8710e95e3240adce",
-          "width": 640
-        },
-        {
-          "height": 300,
-          "url": "https://mosaic.scdn.co/300/ab67616d00001e020a4cb089d28b0895a6735db3ab67616d00001e024ac3fbaa3144607316cc269dab67616d00001e027b583a4730c050819179882cab67616d00001e027e36452d8710e95e3240adce",
-          "width": 300
-        },
-        {
-          "height": 60,
-          "url": "https://mosaic.scdn.co/60/ab67616d00001e020a4cb089d28b0895a6735db3ab67616d00001e024ac3fbaa3144607316cc269dab67616d00001e027b583a4730c050819179882cab67616d00001e027e36452d8710e95e3240adce",
-          "width": 60
-        }
-      ],
-      "owner": "ぷちゆう"
     },
     {
       "id": "4FKP4iJ2JlHHQlegHHgunj",
@@ -4156,6 +4131,31 @@
         }
       ],
       "owner": "msin"
+    },
+    {
+      "id": "1jHN5Cz9eB8udTYGjuUW1F",
+      "name": "KAT-TUN 6人曲(赤西参加曲)リリース順",
+      "description": "KAT-TUNの6人曲リリース順です🏴‍☠️シングル化されているものはアルバムから抜いて重複ないようにしています🎶",
+      "followers": 0,
+      "tracks_total": 62,
+      "images": [
+        {
+          "height": 640,
+          "url": "https://mosaic.scdn.co/640/ab67616d00001e020a4cb089d28b0895a6735db3ab67616d00001e024ac3fbaa3144607316cc269dab67616d00001e027b583a4730c050819179882cab67616d00001e027e36452d8710e95e3240adce",
+          "width": 640
+        },
+        {
+          "height": 300,
+          "url": "https://mosaic.scdn.co/300/ab67616d00001e020a4cb089d28b0895a6735db3ab67616d00001e024ac3fbaa3144607316cc269dab67616d00001e027b583a4730c050819179882cab67616d00001e027e36452d8710e95e3240adce",
+          "width": 300
+        },
+        {
+          "height": 60,
+          "url": "https://mosaic.scdn.co/60/ab67616d00001e020a4cb089d28b0895a6735db3ab67616d00001e024ac3fbaa3144607316cc269dab67616d00001e027b583a4730c050819179882cab67616d00001e027e36452d8710e95e3240adce",
+          "width": 60
+        }
+      ],
+      "owner": "ぷちゆう"
     },
     {
       "id": "5DE7JOWVEUjelDmVTN2pPX",
@@ -4381,7 +4381,7 @@
       "images": [
         {
           "height": null,
-          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72ce5dbef26a6d471abe3ff6c1d",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84e5dbef26a6d471abe3ff6c1d",
           "width": null
         }
       ],
@@ -4693,6 +4693,21 @@
       "owner": "霧"
     },
     {
+      "id": "357q86tdUrdMB076I2MkgJ",
+      "name": "吉田仁人 全曲",
+      "description": "最終編集: 11&#x2F;9 　11&#x2F;9「愛の形」追加！ (ビクターエンターテイメント &#x2F; Colourful Records)",
+      "followers": 0,
+      "tracks_total": 12,
+      "images": [
+        {
+          "height": null,
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72cc7322c9de5c40a564295359c",
+          "width": null
+        }
+      ],
+      "owner": "Haruto"
+    },
+    {
       "id": "3dCODZzzSe5vDgRzuUnAsl",
       "name": "秒速5センチメートル",
       "description": "",
@@ -4716,7 +4731,7 @@
       "images": [
         {
           "height": null,
-          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72c715b6b704402917ee2a0c356",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c715b6b704402917ee2a0c356",
           "width": null
         }
       ],
@@ -4821,7 +4836,7 @@
       "images": [
         {
           "height": null,
-          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72c460475ee55fedcf69fdbf90c",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84460475ee55fedcf69fdbf90c",
           "width": null
         }
       ],
@@ -4861,7 +4876,7 @@
       "images": [
         {
           "height": null,
-          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84e84e585f2d9c5dea2e11fbb1",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72ce84e585f2d9c5dea2e11fbb1",
           "width": null
         }
       ],
