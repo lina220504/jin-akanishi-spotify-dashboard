@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T06:30:16.660Z",
+  "lastUpdated": "2026-11-30T06:56:50.335Z",
   "artist": {
     "id": "5gSFxPK5Te7WRIKL5CEWos",
     "name": "Jin Akanishi",
@@ -4273,6 +4273,31 @@
       "owner": "yu han su"
     },
     {
+      "id": "2sxPggE4fbVtTytLW3mTaL",
+      "name": "仁亀",
+      "description": "",
+      "followers": 0,
+      "tracks_total": 22,
+      "images": [
+        {
+          "height": 640,
+          "url": "https://mosaic.scdn.co/640/ab67616d00001e020a4cb089d28b0895a6735db3ab67616d00001e0224a43a100a9b9711f103cf09ab67616d00001e024ac3fbaa3144607316cc269dab67616d00001e027e36452d8710e95e3240adce",
+          "width": 640
+        },
+        {
+          "height": 300,
+          "url": "https://mosaic.scdn.co/300/ab67616d00001e020a4cb089d28b0895a6735db3ab67616d00001e0224a43a100a9b9711f103cf09ab67616d00001e024ac3fbaa3144607316cc269dab67616d00001e027e36452d8710e95e3240adce",
+          "width": 300
+        },
+        {
+          "height": 60,
+          "url": "https://mosaic.scdn.co/60/ab67616d00001e020a4cb089d28b0895a6735db3ab67616d00001e0224a43a100a9b9711f103cf09ab67616d00001e024ac3fbaa3144607316cc269dab67616d00001e027e36452d8710e95e3240adce",
+          "width": 60
+        }
+      ],
+      "owner": "杏&柊ママ"
+    },
+    {
       "id": "21AEjAgFCyaKWkDAVTWPsz",
       "name": "KAT-TUN/赤西仁",
       "description": "",
@@ -4321,31 +4346,6 @@
         }
       ],
       "owner": "RM"
-    },
-    {
-      "id": "2sxPggE4fbVtTytLW3mTaL",
-      "name": "仁亀",
-      "description": "",
-      "followers": 0,
-      "tracks_total": 22,
-      "images": [
-        {
-          "height": 640,
-          "url": "https://mosaic.scdn.co/640/ab67616d00001e020a4cb089d28b0895a6735db3ab67616d00001e0224a43a100a9b9711f103cf09ab67616d00001e024ac3fbaa3144607316cc269dab67616d00001e027e36452d8710e95e3240adce",
-          "width": 640
-        },
-        {
-          "height": 300,
-          "url": "https://mosaic.scdn.co/300/ab67616d00001e020a4cb089d28b0895a6735db3ab67616d00001e0224a43a100a9b9711f103cf09ab67616d00001e024ac3fbaa3144607316cc269dab67616d00001e027e36452d8710e95e3240adce",
-          "width": 300
-        },
-        {
-          "height": 60,
-          "url": "https://mosaic.scdn.co/60/ab67616d00001e020a4cb089d28b0895a6735db3ab67616d00001e0224a43a100a9b9711f103cf09ab67616d00001e024ac3fbaa3144607316cc269dab67616d00001e027e36452d8710e95e3240adce",
-          "width": 60
-        }
-      ],
-      "owner": "杏&柊ママ"
     },
     {
       "id": "07NHFy6fiazXgPNQ3p8XGQ",
@@ -4688,46 +4688,6 @@
       "owner": "Nakamuratakm"
     },
     {
-      "id": "512GuHkURgjuRnukKzJsd8",
-      "name": "KAT-TUN人気曲　BEST 50",
-      "description": "Spotifyで配信されているKAT-TUN人気曲50曲集めました📣　　　　　　　　　　　　　　　　　　　　　　　　　シングル表題曲、デビュー前ジュニア時代の曲、隠れ名曲など厳選！　　　　　　　　　　　　　　　　　　　　　　　　　ドライブやおうち時間のBGMなどお好きな時にどうぞ🎧　　　　　　　　　　　　　　　　　　　　　　　　　　　　聞けなくなっている曲は入っていません！",
-      "followers": 0,
-      "tracks_total": 51,
-      "images": [
-        {
-          "height": null,
-          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84e5dbef26a6d471abe3ff6c1d",
-          "width": null
-        }
-      ],
-      "owner": "Mi"
-    },
-    {
-      "id": "1m8yHbnBNey5D9HIzvPSga",
-      "name": "吉田仁人　全曲(2026/06/08更新)",
-      "description": "仁人くんの歌を集めました",
-      "followers": 0,
-      "tracks_total": 12,
-      "images": [
-        {
-          "height": 640,
-          "url": "https://mosaic.scdn.co/640/ab67616d00001e023e21c16dacd4d142b8c2a822ab67616d00001e025143fda9a67b19ec706418a0ab67616d00001e02911a5b0496c641ff37b3fd7fab67616d00001e02f6dfddd212637ea499e678e4",
-          "width": 640
-        },
-        {
-          "height": 300,
-          "url": "https://mosaic.scdn.co/300/ab67616d00001e023e21c16dacd4d142b8c2a822ab67616d00001e025143fda9a67b19ec706418a0ab67616d00001e02911a5b0496c641ff37b3fd7fab67616d00001e02f6dfddd212637ea499e678e4",
-          "width": 300
-        },
-        {
-          "height": 60,
-          "url": "https://mosaic.scdn.co/60/ab67616d00001e023e21c16dacd4d142b8c2a822ab67616d00001e025143fda9a67b19ec706418a0ab67616d00001e02911a5b0496c641ff37b3fd7fab67616d00001e02f6dfddd212637ea499e678e4",
-          "width": 60
-        }
-      ],
-      "owner": "霧"
-    },
-    {
       "id": "357q86tdUrdMB076I2MkgJ",
       "name": "吉田仁人 全曲",
       "description": "最終編集: 11&#x2F;9 　11&#x2F;9「愛の形」追加！ (ビクターエンターテイメント &#x2F; Colourful Records)",
@@ -4741,6 +4701,21 @@
         }
       ],
       "owner": "Haruto"
+    },
+    {
+      "id": "2qFL6njEs7GqkD5Opp8TMs",
+      "name": "関西ジュニア CONCERT 2026 ～僕たち粉もんちゃうで～",
+      "description": "2026&#x2F;11&#x2F;12(木) ～ 2026&#x2F;11&#x2F;28(土) · 会場: オリックス劇場 (大阪府) 神戸国際会館こくさいホール (兵庫県)■出演 嶋﨑斗亜・大西風雅・岡﨑彪太郎渡邉大我・野田開仁・森ケイン・井上蒼生・北野快浬・濱出顕斗・中崎結翔元重瑛翔・藤本有惺・岡野すこやか・谷口尊星・三浦慎ノ亮",
+      "followers": 0,
+      "tracks_total": 20,
+      "images": [
+        {
+          "height": null,
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da849288ae704aff670fb54644b3",
+          "width": null
+        }
+      ],
+      "owner": "事務所セトリ"
     },
     {
       "id": "7881c3E3coAgQ3YRwnt9AE",
@@ -4781,21 +4756,6 @@
         }
       ],
       "owner": "よーた"
-    },
-    {
-      "id": "0QY1TIxcF62ABTd6BbyMUP",
-      "name": "JIN　仁　曲",
-      "description": "",
-      "followers": 0,
-      "tracks_total": 8,
-      "images": [
-        {
-          "height": null,
-          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84715b6b704402917ee2a0c356",
-          "width": null
-        }
-      ],
-      "owner": "筋肉太郎"
     },
     {
       "id": "3Z0K0AQPVxKMq2vQWNJhQT",
@@ -4933,29 +4893,29 @@
       "owner": "Elwood.yk"
     },
     {
-      "id": "1YMuIxEeyWN9vlgDd1tmR2",
-      "name": "仁亀",
+      "id": "2rxCPFooWQ0C4gVT0tEC3U",
+      "name": "西川貴教全曲",
       "description": "",
       "followers": 0,
-      "tracks_total": 23,
+      "tracks_total": 270,
       "images": [
         {
           "height": 640,
-          "url": "https://mosaic.scdn.co/640/ab67616d00001e020a4cb089d28b0895a6735db3ab67616d00001e024e08e24a86d8ad195b36e943ab67616d00001e02ea037b3edc01f7dbe01e2967ab67616d00001e02fdec3d858182b711d56c7844",
+          "url": "https://mosaic.scdn.co/640/ab67616d00001e022c5222f5aa001a45698373baab67616d00001e0253b91c79953c1fadf6de632dab67616d00001e028dc5283d191a182892693943ab67616d00001e02d5b7a67c00759e05f8174506",
           "width": 640
         },
         {
           "height": 300,
-          "url": "https://mosaic.scdn.co/300/ab67616d00001e020a4cb089d28b0895a6735db3ab67616d00001e024e08e24a86d8ad195b36e943ab67616d00001e02ea037b3edc01f7dbe01e2967ab67616d00001e02fdec3d858182b711d56c7844",
+          "url": "https://mosaic.scdn.co/300/ab67616d00001e022c5222f5aa001a45698373baab67616d00001e0253b91c79953c1fadf6de632dab67616d00001e028dc5283d191a182892693943ab67616d00001e02d5b7a67c00759e05f8174506",
           "width": 300
         },
         {
           "height": 60,
-          "url": "https://mosaic.scdn.co/60/ab67616d00001e020a4cb089d28b0895a6735db3ab67616d00001e024e08e24a86d8ad195b36e943ab67616d00001e02ea037b3edc01f7dbe01e2967ab67616d00001e02fdec3d858182b711d56c7844",
+          "url": "https://mosaic.scdn.co/60/ab67616d00001e022c5222f5aa001a45698373baab67616d00001e0253b91c79953c1fadf6de632dab67616d00001e028dc5283d191a182892693943ab67616d00001e02d5b7a67c00759e05f8174506",
           "width": 60
         }
       ],
-      "owner": "Hiroko..."
+      "owner": "タイキ"
     }
   ]
 }
