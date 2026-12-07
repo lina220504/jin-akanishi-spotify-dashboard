@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T06:31:44.866Z",
+  "lastUpdated": "2026-12-07T06:56:39.297Z",
   "artist": {
     "id": "5gSFxPK5Te7WRIKL5CEWos",
     "name": "Jin Akanishi",
@@ -4076,7 +4076,7 @@
       "images": [
         {
           "height": null,
-          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da842180a695c59a6effa37a19ce",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da842180a695c59a6effa37a19ce",
           "width": null
         }
       ],
@@ -4258,31 +4258,6 @@
       "owner": "yutayuta"
     },
     {
-      "id": "6hJkOmQvPK5eBp1cMWMwiI",
-      "name": "赤西仁",
-      "description": "",
-      "followers": 0,
-      "tracks_total": 68,
-      "images": [
-        {
-          "height": 640,
-          "url": "https://mosaic.scdn.co/640/ab67616d00001e025b7dac7a9691f6dea7c9b8b5ab67616d00001e028854136767fed16cea8318f1ab67616d00001e02cf9a38f72790bc8639f1aff0ab67616d00001e02fdec3d858182b711d56c7844",
-          "width": 640
-        },
-        {
-          "height": 300,
-          "url": "https://mosaic.scdn.co/300/ab67616d00001e025b7dac7a9691f6dea7c9b8b5ab67616d00001e028854136767fed16cea8318f1ab67616d00001e02cf9a38f72790bc8639f1aff0ab67616d00001e02fdec3d858182b711d56c7844",
-          "width": 300
-        },
-        {
-          "height": 60,
-          "url": "https://mosaic.scdn.co/60/ab67616d00001e025b7dac7a9691f6dea7c9b8b5ab67616d00001e028854136767fed16cea8318f1ab67616d00001e02cf9a38f72790bc8639f1aff0ab67616d00001e02fdec3d858182b711d56c7844",
-          "width": 60
-        }
-      ],
-      "owner": "Xuexuexx"
-    },
-    {
       "id": "3lGMLTBwgB5IPovfiWqUH0",
       "name": "ムラサキ赤西仁",
       "description": "",
@@ -4306,6 +4281,31 @@
         }
       ],
       "owner": "marin"
+    },
+    {
+      "id": "6hJkOmQvPK5eBp1cMWMwiI",
+      "name": "赤西仁",
+      "description": "",
+      "followers": 0,
+      "tracks_total": 68,
+      "images": [
+        {
+          "height": 640,
+          "url": "https://mosaic.scdn.co/640/ab67616d00001e025b7dac7a9691f6dea7c9b8b5ab67616d00001e028854136767fed16cea8318f1ab67616d00001e02cf9a38f72790bc8639f1aff0ab67616d00001e02fdec3d858182b711d56c7844",
+          "width": 640
+        },
+        {
+          "height": 300,
+          "url": "https://mosaic.scdn.co/300/ab67616d00001e025b7dac7a9691f6dea7c9b8b5ab67616d00001e028854136767fed16cea8318f1ab67616d00001e02cf9a38f72790bc8639f1aff0ab67616d00001e02fdec3d858182b711d56c7844",
+          "width": 300
+        },
+        {
+          "height": 60,
+          "url": "https://mosaic.scdn.co/60/ab67616d00001e025b7dac7a9691f6dea7c9b8b5ab67616d00001e028854136767fed16cea8318f1ab67616d00001e02cf9a38f72790bc8639f1aff0ab67616d00001e02fdec3d858182b711d56c7844",
+          "width": 60
+        }
+      ],
+      "owner": "Xuexuexx"
     },
     {
       "id": "5uvdE8bJfMQo8an0sk4FAO",
@@ -4498,31 +4498,6 @@
       "owner": "Megumi"
     },
     {
-      "id": "6WYXEpzsngxNv7wRAJo3X2",
-      "name": "赤西仁",
-      "description": "",
-      "followers": 0,
-      "tracks_total": 61,
-      "images": [
-        {
-          "height": 640,
-          "url": "https://mosaic.scdn.co/640/ab67616d00001e024374012d0e03109cf3e7d0b4ab67616d00001e027e4e57cb4ca8ff4860b6d112ab67616d00001e02cf9a38f72790bc8639f1aff0ab67616d00001e02fdec3d858182b711d56c7844",
-          "width": 640
-        },
-        {
-          "height": 300,
-          "url": "https://mosaic.scdn.co/300/ab67616d00001e024374012d0e03109cf3e7d0b4ab67616d00001e027e4e57cb4ca8ff4860b6d112ab67616d00001e02cf9a38f72790bc8639f1aff0ab67616d00001e02fdec3d858182b711d56c7844",
-          "width": 300
-        },
-        {
-          "height": 60,
-          "url": "https://mosaic.scdn.co/60/ab67616d00001e024374012d0e03109cf3e7d0b4ab67616d00001e027e4e57cb4ca8ff4860b6d112ab67616d00001e02cf9a38f72790bc8639f1aff0ab67616d00001e02fdec3d858182b711d56c7844",
-          "width": 60
-        }
-      ],
-      "owner": "Kingkota"
-    },
-    {
       "id": "1YMuIxEeyWN9vlgDd1tmR2",
       "name": "仁亀",
       "description": "",
@@ -4546,6 +4521,31 @@
         }
       ],
       "owner": "Hiroko..."
+    },
+    {
+      "id": "6WYXEpzsngxNv7wRAJo3X2",
+      "name": "赤西仁",
+      "description": "",
+      "followers": 0,
+      "tracks_total": 61,
+      "images": [
+        {
+          "height": 640,
+          "url": "https://mosaic.scdn.co/640/ab67616d00001e024374012d0e03109cf3e7d0b4ab67616d00001e027e4e57cb4ca8ff4860b6d112ab67616d00001e02cf9a38f72790bc8639f1aff0ab67616d00001e02fdec3d858182b711d56c7844",
+          "width": 640
+        },
+        {
+          "height": 300,
+          "url": "https://mosaic.scdn.co/300/ab67616d00001e024374012d0e03109cf3e7d0b4ab67616d00001e027e4e57cb4ca8ff4860b6d112ab67616d00001e02cf9a38f72790bc8639f1aff0ab67616d00001e02fdec3d858182b711d56c7844",
+          "width": 300
+        },
+        {
+          "height": 60,
+          "url": "https://mosaic.scdn.co/60/ab67616d00001e024374012d0e03109cf3e7d0b4ab67616d00001e027e4e57cb4ca8ff4860b6d112ab67616d00001e02cf9a38f72790bc8639f1aff0ab67616d00001e02fdec3d858182b711d56c7844",
+          "width": 60
+        }
+      ],
+      "owner": "Kingkota"
     },
     {
       "id": "4tbsSg6nNmLXgsDXA3aZPm",
@@ -4596,31 +4596,6 @@
         }
       ],
       "owner": "Haruka"
-    },
-    {
-      "id": "7LmqE0lO1YBDQWoDuRqjBs",
-      "name": "赤西仁",
-      "description": "",
-      "followers": 0,
-      "tracks_total": 18,
-      "images": [
-        {
-          "height": 640,
-          "url": "https://mosaic.scdn.co/640/ab67616d00001e0299d915fe33633d589d82b5f9ab67616d00001e02e2c929cf69ebd6347f1b4043ab67616d00001e02ea037b3edc01f7dbe01e2967ab67616d00001e02fdec3d858182b711d56c7844",
-          "width": 640
-        },
-        {
-          "height": 300,
-          "url": "https://mosaic.scdn.co/300/ab67616d00001e0299d915fe33633d589d82b5f9ab67616d00001e02e2c929cf69ebd6347f1b4043ab67616d00001e02ea037b3edc01f7dbe01e2967ab67616d00001e02fdec3d858182b711d56c7844",
-          "width": 300
-        },
-        {
-          "height": 60,
-          "url": "https://mosaic.scdn.co/60/ab67616d00001e0299d915fe33633d589d82b5f9ab67616d00001e02e2c929cf69ebd6347f1b4043ab67616d00001e02ea037b3edc01f7dbe01e2967ab67616d00001e02fdec3d858182b711d56c7844",
-          "width": 60
-        }
-      ],
-      "owner": "jo61sjom61ktl4cv1jtxw3hca"
     },
     {
       "id": "4D3FO9Lgn5VK8Eqv8gahcU",
@@ -4701,21 +4676,6 @@
         }
       ],
       "owner": "霧"
-    },
-    {
-      "id": "357q86tdUrdMB076I2MkgJ",
-      "name": "吉田仁人 全曲",
-      "description": "最終編集: 11&#x2F;9 　11&#x2F;9「愛の形」追加！ (ビクターエンターテイメント &#x2F; Colourful Records)",
-      "followers": 0,
-      "tracks_total": 12,
-      "images": [
-        {
-          "height": null,
-          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84c7322c9de5c40a564295359c",
-          "width": null
-        }
-      ],
-      "owner": "Haruto"
     },
     {
       "id": "3dCODZzzSe5vDgRzuUnAsl",
@@ -4856,6 +4816,31 @@
         }
       ],
       "owner": "Elwood.yk"
+    },
+    {
+      "id": "2rxCPFooWQ0C4gVT0tEC3U",
+      "name": "西川貴教全曲",
+      "description": "",
+      "followers": 0,
+      "tracks_total": 270,
+      "images": [
+        {
+          "height": 640,
+          "url": "https://mosaic.scdn.co/640/ab67616d00001e022c5222f5aa001a45698373baab67616d00001e0253b91c79953c1fadf6de632dab67616d00001e028dc5283d191a182892693943ab67616d00001e02d5b7a67c00759e05f8174506",
+          "width": 640
+        },
+        {
+          "height": 300,
+          "url": "https://mosaic.scdn.co/300/ab67616d00001e022c5222f5aa001a45698373baab67616d00001e0253b91c79953c1fadf6de632dab67616d00001e028dc5283d191a182892693943ab67616d00001e02d5b7a67c00759e05f8174506",
+          "width": 300
+        },
+        {
+          "height": 60,
+          "url": "https://mosaic.scdn.co/60/ab67616d00001e022c5222f5aa001a45698373baab67616d00001e0253b91c79953c1fadf6de632dab67616d00001e028dc5283d191a182892693943ab67616d00001e02d5b7a67c00759e05f8174506",
+          "width": 60
+        }
+      ],
+      "owner": "タイキ"
     }
   ]
 }
