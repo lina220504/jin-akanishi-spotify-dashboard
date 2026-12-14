@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-07T06:56:39.766Z",
-  "dataPoints": 55,
+  "lastUpdated": "2026-12-14T12:42:07.666Z",
+  "dataPoints": 56,
   "dateRange": {
     "start": "2025-12-12",
-    "end": "2026-12-07"
+    "end": "2026-12-14"
   },
   "artistPopularity": [
     {
@@ -335,6 +335,12 @@
       "timestamp": "2026-12-07T06:56:39.752Z",
       "popularity": 41,
       "followers": 100293
+    },
+    {
+      "date": "2026-12-14",
+      "timestamp": "2026-12-14T12:42:07.649Z",
+      "popularity": 41,
+      "followers": 100387
     }
   ],
   "trackPopularity": [
@@ -562,6 +568,10 @@
         },
         {
           "date": "2026-12-07",
+          "popularity": 49
+        },
+        {
+          "date": "2026-12-14",
           "popularity": 49
         }
       ]
@@ -791,6 +801,10 @@
         {
           "date": "2026-12-07",
           "popularity": 48
+        },
+        {
+          "date": "2026-12-14",
+          "popularity": 48
         }
       ]
     },
@@ -1019,6 +1033,10 @@
         {
           "date": "2026-12-07",
           "popularity": 38
+        },
+        {
+          "date": "2026-12-14",
+          "popularity": 37
         }
       ]
     },
@@ -1246,6 +1264,10 @@
         },
         {
           "date": "2026-12-07",
+          "popularity": 36
+        },
+        {
+          "date": "2026-12-14",
           "popularity": 36
         }
       ]
@@ -1475,6 +1497,10 @@
         {
           "date": "2026-12-07",
           "popularity": 32
+        },
+        {
+          "date": "2026-12-14",
+          "popularity": 31
         }
       ]
     },
@@ -1703,6 +1729,10 @@
         {
           "date": "2026-12-07",
           "popularity": 32
+        },
+        {
+          "date": "2026-12-14",
+          "popularity": 31
         }
       ]
     },
@@ -1931,6 +1961,10 @@
         {
           "date": "2026-12-07",
           "popularity": 33
+        },
+        {
+          "date": "2026-12-14",
+          "popularity": 32
         }
       ]
     },
@@ -2327,6 +2361,10 @@
         {
           "date": "2026-12-07",
           "popularity": 35
+        },
+        {
+          "date": "2026-12-14",
+          "popularity": 34
         }
       ]
     },
@@ -2483,6 +2521,10 @@
         {
           "date": "2026-12-07",
           "popularity": 34
+        },
+        {
+          "date": "2026-12-14",
+          "popularity": 34
         }
       ]
     },
@@ -2638,6 +2680,10 @@
         },
         {
           "date": "2026-12-07",
+          "popularity": 33
+        },
+        {
+          "date": "2026-12-14",
           "popularity": 33
         }
       ]
