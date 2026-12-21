@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T04:13:25.904Z",
+  "lastUpdated": "2026-12-21T04:38:15.474Z",
   "artist": {
     "id": "5gSFxPK5Te7WRIKL5CEWos",
     "name": "Jin Akanishi",
@@ -4841,11 +4841,36 @@
       "images": [
         {
           "height": null,
-          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c460475ee55fedcf69fdbf90c",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72c460475ee55fedcf69fdbf90c",
           "width": null
         }
       ],
       "owner": "Elwood.yk"
+    },
+    {
+      "id": "4DmDwsq2FVbPUAJp8Qi2qs",
+      "name": "香西かおりベスト",
+      "description": "",
+      "followers": 0,
+      "tracks_total": 54,
+      "images": [
+        {
+          "height": 640,
+          "url": "https://mosaic.scdn.co/640/ab67616d00001e023ba33786343232fdd1c3ad8dab67616d00001e024ae4ffced0272b01a6a36c2cab67616d00001e0254e9e337306efaf3570ada98ab67616d00001e026df2267651847962c740ca79",
+          "width": 640
+        },
+        {
+          "height": 300,
+          "url": "https://mosaic.scdn.co/300/ab67616d00001e023ba33786343232fdd1c3ad8dab67616d00001e024ae4ffced0272b01a6a36c2cab67616d00001e0254e9e337306efaf3570ada98ab67616d00001e026df2267651847962c740ca79",
+          "width": 300
+        },
+        {
+          "height": 60,
+          "url": "https://mosaic.scdn.co/60/ab67616d00001e023ba33786343232fdd1c3ad8dab67616d00001e024ae4ffced0272b01a6a36c2cab67616d00001e0254e9e337306efaf3570ada98ab67616d00001e026df2267651847962c740ca79",
+          "width": 60
+        }
+      ],
+      "owner": "Smcattu"
     },
     {
       "id": "2yCCdBLqfJTSYX8vSwOGEW",
